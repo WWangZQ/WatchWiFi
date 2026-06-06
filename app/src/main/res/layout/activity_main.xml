@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WPA2-Enterprise 配置"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SSID"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etSsid"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="HKUSTGZ"
+            android:textSize="14sp"
+            android:inputType="text"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="身份 (Identity)"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etIdentity"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="zwang610"
+            android:textSize="14sp"
+            android:inputType="text"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="密码"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="密码"
+            android:textSize="14sp"
+            android:inputType="textPassword"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="匿名身份 (可选)"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etAnonIdentity"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="留空则不设"
+            android:textSize="14sp"
+            android:inputType="text"
+            android:importantForAutofill="no" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EAP 方法"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/spEap"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phase 2 认证"
+            android:textSize="13sp" />
+
+        <Spinner
+            android:id="@+id/spPhase2"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="域名匹配 domainSuffixMatch *"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etDomainSuffix"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="nce.hkust-gz.edu.cn"
+            android:textSize="14sp"
+            android:inputType="textUri"
+            android:importantForAutofill="no" />
+
+        <Button
+            android:id="@+id/btnDirect"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="直接连接"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/btnApply"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="添加建议 (备用)"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="状态"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
+            android:text="就绪"
+            android:textSize="12sp"
+            android:background="#F5F5F5"
+            android:padding="6dp"
+            android:scrollbars="vertical" />
+
+    </LinearLayout>
+</ScrollView>

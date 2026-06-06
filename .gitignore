@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Platform-tools binaries & flashing artifacts (don't commit)
+adb-fastboot/*.exe
+adb-fastboot/*.dll
+adb-fastboot/*.img
+
+# Certificates — never commit the school's private CA (provide locally)
+*.crt
+*.cer
+*.pem
